@@ -101,4 +101,4 @@ This project is licensed under the MIT License.
 
 ---
 
-Made with ❤️ by [Avi Garg](https://github.com/gargavi-oss)
+Made with ❤️ by [Aarushi bakshi](https://github.com/gargavi-oss)
