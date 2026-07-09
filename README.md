@@ -2,9 +2,8 @@
 
 SendFiles is a modern, fast, and minimal file sharing application built with the MERN stack. Users can securely send and receive files through unique download codes and links. Files auto-expire after 5 minutes to keep things light and private.
 
-🔗 **Live Website:** [send-files-xi.vercel.app](https://send-files-xi.vercel.app/)\
-📁 **GitHub Repo:** [github.com/gargavi-oss/send-files](https://github.com/gargavi-oss/send-files)
-
+🔗 Live Website: https://sendfiles-indol.vercel.app/
+📁 GitHub Repo: https://github.com/aarushibakshi06-coder/sendfiles
 ---
 
 ## ✨ Features
